@@ -1,0 +1,24 @@
+{
+  "title": "Fractional Stability, Minimal Counterexample Structure, and Local Barriers for the Erdős–Nešetřil Conjecture at Δ = 4",
+  "description": "Unconditional theorems and reproducible computational certificates on the Erdős–Nešetřil Strong Edge-Coloring Conjecture at Δ = 4 (Erdős Problem #149): Exact Strong-Clique Stability (ω = 20 ⇔ C_5[2], ω = 19 impossible, ω = 18 ⇔ overline(C_9^2), ω ≤ 17 otherwise), Unconditional Fractional EN-4 (χ'_{s,f} ≤ 20) and Sharp Fractional Stability (χ'_{s,f} ≤ 19.5 for G ≠ C_5[2]), Integer EN-4 for all Vizing Class-1 graphs of girth ≥ 7, an unconditional Minimal Counterexample Structural Theorem at k = 20 (dist(T_1, T_2) ≥ 3, Q_3-free, t(G) ≤ floor(n/9), 4n_3 + 3t ≤ n), Induced Matching Lower Bound ν_s(G) ≥ n/8 at girth ≥ 6, Overfull-Free Residual Lemma, Bichromatic Shattering Theorem, Petersen 2-factorization M_3 anatomy at girth ≥ 7, and a unified local-vs.-global barrier map on L(T_4)^2.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Kumar, Gaurang",
+      "affiliation": "IIT Madras BS Program, India"
+    }
+  ],
+  "keywords": [
+    "strong edge-coloring",
+    "Erdős–Nešetřil conjecture",
+    "Erdős Problem 149",
+    "fractional chromatic index",
+    "Alon–Tarsi method",
+    "induced matching",
+    "minimal counterexample",
+    "graph theory"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

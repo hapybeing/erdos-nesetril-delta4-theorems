@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this preprint or verification suite, please cite it as below."
+title: "Fractional Stability, Minimal Counterexample Structure, and Local Barriers for the Erdős–Nešetřil Conjecture at Δ = 4"
+type: software
+authors:
+  - family-names: "Kumar"
+    given-names: "Gaurang"
+    email: "gaurangk.inbox@gmail.com"
+    affiliation: "IIT Madras BS Program, India"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/hapybeing/erdos-nesetril-delta4-theorems"
+keywords:
+  - strong edge-coloring
+  - Erdos-Nesetril conjecture
+  - fractional chromatic index
+  - Alon-Tarsi method
+  - induced matching
+  - graph theory
