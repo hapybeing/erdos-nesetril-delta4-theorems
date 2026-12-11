@@ -1,5 +1,6 @@
 # Fractional Stability, Minimal Counterexample Structure, and Local Barriers for the Erdős–Nešetřil Conjecture at Δ = 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25085051.svg)](https://doi.org/10.5281/zenodo.25085051)
 [![Verify & Build Paper](https://github.com/hapybeing/erdos-nesetril-delta4-theorems/actions/workflows/verify.yml/badge.svg)](https://github.com/hapybeing/erdos-nesetril-delta4-theorems/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 

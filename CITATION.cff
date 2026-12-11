@@ -9,6 +9,7 @@ authors:
     affiliation: "IIT Madras BS Program, India"
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25085051"
 license: "MIT"
 repository-code: "https://github.com/hapybeing/erdos-nesetril-delta4-theorems"
 keywords:
